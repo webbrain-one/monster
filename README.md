@@ -1,3 +1,5 @@
+
+
 # monster
 
 > 基于以下技术构建
@@ -28,5 +30,11 @@ yarn install
 ```bash
 yarn serve
 ```
+
+**4、打包项目**
+```bash
+yarn build
+```
+
 ## 注意事项
 封装的 ` Ueditor ` 编辑器默认加载远程 ` CDN ` 资源文件，如果需要加载本地资源，请解压 ` public/static/neditor.zip ` 文件。
